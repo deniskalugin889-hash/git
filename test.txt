@@ -1,1 +1,5 @@
+conflict-branch
 Это текст из ветки conflict-branch
+
+Это текст из main, но измененный
+main
